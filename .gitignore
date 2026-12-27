@@ -1,0 +1,22 @@
+# gekaufte Melodie bleibt lokal
+melodie.local.js
+*.mid
+*.midi
+*.kar
+*.mscz
+*.musicxml
+*.mxl
+*.rds
+*.RDS
+*.qs
+*.xlsx
+*.xls
+*.csv
+*.tsv
+*.ngd
+*.pdf
+*.png
+*.html
+!index.html
+*.knit.md
+output/
